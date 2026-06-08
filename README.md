@@ -1,3 +1,7 @@
+Demo: https://www.youtube.com/watch?v=0ecPDhA7TYw
+Website: www.morving-tech.dk
+Personal website: www.gustav-morving.dk
+
 # Lokal Email Assistant — by Morving Tech
 
 En lokal AI-email-assistent der kører på din egen computer. Den læser, sorterer og
