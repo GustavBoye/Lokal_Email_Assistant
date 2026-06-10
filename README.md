@@ -4,24 +4,22 @@ Personal website: www.gustav-morving.dk
 
 # Lokal Email Assistant — by Morving Tech
 
-En lokal AI-email-assistent der kører på din egen computer. Den læser, sorterer og
-besvarer email med AI (lokal Ollama som standard, eller Claude/Gemini med din egen
-API-nøgle). Dine emails forlader ikke din maskine ud over til den AI-udbyder du selv vælger.
+A local AI email assistant that runs on your own computer. It reads, sorts and replies to
+email with AI (local Ollama by default, or Claude/Gemini with your own API key). Your emails
+never leave your machine except to the AI provider you choose yourself.
 
-## Download & kør (Windows)
+## Download & run (Windows)
 
-1. Hent **`LokalEmailAssistant.exe`** her fra siden (klik på filen → **Download**).
-2. Dobbeltklik den. Et lille konsolvindue starter programmet, og din browser åbner
-   automatisk på appen (`http://127.0.0.1:3001`).
-3. Indtast din **licensnøgle** (`LAA-XXXX-XXXX-XXXX-XXXX`) én gang — så er du klar.
-4. Tilslut din egen email-konto og brug din egen AI-nøgle eller en lokal Ollama-model.
+1. Download **`LokalEmailAssistant.exe`** from this page (click the file → **Download**).
+2. Double‑click it. A small console window starts the program and your browser opens the app
+   automatically (`http://127.0.0.1:3001`).
+3. Connect your own email account and use your own AI key or a local Ollama model.
 
-Kræver Windows 64-bit og internet ved opstart (licens-tjek). Du behøver **ikke** at
-installere Node eller andet — alt er samlet i `.exe`-filen.
+No license key is required while free access is enabled. You need Windows 64‑bit and (only at
+startup) an internet connection. You do **not** need to install Node or anything else — it's
+all bundled in the `.exe`.
 
-## Licens
+## License
 
-Proprietær software. Kræver en gyldig licensnøgle fra Morving Tech. Kopiering, ændring
-eller distribution uden tilladelse er ikke tilladt.
-
-© 2026 Morving Tech. All rights reserved.
+Proprietary software. © 2026 Morving Tech. Copying, modifying or redistributing without
+permission is not allowed. No license key? Contact **gustav@morving-tech.dk**.
